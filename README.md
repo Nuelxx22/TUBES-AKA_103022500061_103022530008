@@ -26,7 +26,7 @@ Kedua algoritma diimplementasikan secara manual (tanpa fungsi `search`/`sort` ba
    - Memerlukan data yang sudah terurut berdasarkan `id` (diurutkan manual menggunakan **Merge Sort** `merge_sort` di `src/algorithms.py`). Setiap panggilan rekursif memeriksa indeks tengah `mid = (low + high) // 2`, lalu membuang separuh ruang pencarian kiri atau kanan.
    - **Relevansi:** Sangat efisien untuk pencarian berulang pada katalog properti besar (hingga 21.613 data) karena jumlah langkah tumbuh logaritmik ($\log_2 n$).
 
-## 3. Cara Menjalankan Aplikasi Secara Lokal
+## 3. Cara Menjalankan Aplikasi Secara Local
 1. Pastikan Python 3.10+ sudah terpasang.
 2. Masuk ke folder proyek:
    ```bash
