@@ -46,7 +46,7 @@ Kedua algoritma diimplementasikan secara manual (tanpa fungsi `search`/`sort` ba
    ```
 6. Aplikasi otomatis terbuka di browser pada alamat `http://localhost:8501`.
 
-## 4. Screenshot Aplikasi (5 Screenshot Wajib)
+## 4. Screenshot Aplikasi
 Simpan hasil tangkapan layar aplikasi di folder `screenshots/` sesuai nama file berikut:
 
 ### 4.1 Tampilan Utama Aplikasi
@@ -94,7 +94,7 @@ Pengujian dilakukan menggunakan `time.perf_counter_ns()` di `src/benchmark.py` (
 | **Linear Search (Iteratif)** | $O(1)$ | $O(n)$ | $O(n)$ | $O(1)$ | Tidak wajib terurut |
 | **Binary Search (Rekursif)** | $O(1)$ | $O(\log n)$ | $O(\log n)$ | $O(\log n)$ (*call stack*) | Wajib terurut (`merge_sort`: $O(n \log n)$) |
 
-## 7. Analisis Perbandingan (Empiris vs Teori)
+## 7. Analisis Perbandingan
 Hasil pengujian empiris **konsisten dengan teori kompleksitas asimtotik**:
 - **Linear Search (Iteratif):** Pada *best case* ($O(1)$), waktunya sangat cepat dan konstan (`0.113–0.157 µs`), bahkan sedikit lebih cepat dari *best case* Binary Search (`0.198–0.248 µs`) karena tidak memiliki *overhead* pemanggilan fungsi rekursif. Namun pada *average* dan *worst case*, waktu dan langkahnya naik secara **linear** (`3.098 µs` / 100 langkah di `n = 100` menjadi `41.196 µs` / 1000 langkah di `n = 1000`).
 - **Binary Search (Rekursif):** Pada *average* dan *worst case*, waktu eksekusi hampir datar dan tumbuh **logaritmik** (`0.659 µs` / 6 langkah di `n = 100` menjadi `1.087 µs` / 9 langkah di `n = 1000`). Pada *worst case* `n = 1000`, Binary Search tercatat **~38x lebih cepat** dibandingkan Linear Search.
